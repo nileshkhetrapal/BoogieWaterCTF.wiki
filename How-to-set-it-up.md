@@ -45,4 +45,6 @@ Now the Pivot Box is all configured!
 ## Attacker
 On another Ubuntu machine, make sure that you have access to the same VLAN as the Pivot Box. In this case, use Vmnet8.
 
+![3](https://user-images.githubusercontent.com/54885134/205618398-ff40028e-c4aa-433b-9220-5ac598f65526.png)
+
 As long as the attacker has SSH capabilities to the pivot box, it is all set up!
