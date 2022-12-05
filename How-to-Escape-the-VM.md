@@ -1,0 +1,1 @@
+For you to be able to escape the system you need to have root privileges on the guest ubuntu server and it needs to be on the same network as the Host ubuntu desktop VM. 
