@@ -1,7 +1,7 @@
 Downloads:
 
 
-## Victim01
+## Victim
 Before the VM can be powered on, we have to modify its network configuration. In VMWare, create a new VMnet _In this example, we are using VMnet8_ and make sure that it is connected via NAT. We do this to simulate solely having access to the PivotBox.  
 
 Configure victim user
