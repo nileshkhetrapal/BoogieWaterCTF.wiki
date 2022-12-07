@@ -1,4 +1,5 @@
 For you to be able to escape the system you need to have root privileges on the guest ubuntu server and it needs to be on the same network as the Host ubuntu desktop VM. 
+Video guide: [[Kali-lab - VMware Workstation 2022-12-07 05-28-33.mp4 - Google Drive](https://drive.google.com/file/d/1i5eHkz-9JETT5ta2Ob01Z8Px--EsMotL/view?usp=sharing)](https://drive.google.com/file/d/1i5eHkz-9JETT5ta2Ob01Z8Px--EsMotL/view?usp=sharing)
 Enumeration:
 
 We used dirb to find out what the webserver was being used for.
